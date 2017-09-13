@@ -33,13 +33,13 @@ Periods: 4
 
 ### Period 3
 
-1. Write down tonight's homework in your planner and leave your planner on your desk for me to sign
-2. Check your email for the lesson objectives, opening instructions, and homework
+1. Check your email for the lesson objectives, opening instructions, and homework
+2. Write down tonight's homework in your planner and leave your planner on your desk for me to sign
 
 ### Period 4
 
-1. Write down tonight's homework in your planner and leave your planner on your desk for me to sign
-2. Check your email for the lesson objectives, opening instructions, and homework
+1. Check your email for the lesson objectives, opening instructions, and homework
+2. Write down tonight's homework in your planner and leave your planner on your desk for me to sign
 
 ## Assessment
 
