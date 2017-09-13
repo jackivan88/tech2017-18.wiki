@@ -1,8 +1,3 @@
----
-title: Orientation
-author: John Olinda
----
-
 Text: Course Syllabus  
 Periods: 1  
 
