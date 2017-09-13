@@ -82,23 +82,18 @@ Windows Login Tutorial (oo. 2,3): Complete this assignment silently so you don't
 
 ## Guided Practice
 
-1. 
+1. Create and share a Word document
+   - Open Office.com and click the Word icon
+   - Choose `APA style paper`
+   - Click the blue `Share` button in the upper-right corner
+   - Click `Anyone with the link can view and edit` and choose `Specific people` and uncheck `Allow editing`
+   - Type `j.olinda@chapelfield.org` where it says `Enter a name or email address`
+   - Click `Send`
 
 ## Independent Practice
-
-1. 
-
-## Guided Instruction
-
-1. 
-
-## Guided Practice
-
-1. 
-
-## Independent Practice
-
-1. 
+ 
+1. Create and share a PowerPoint presentation
+2. Create and share an Excel spreadsheet
 
 ## Assessment
 
