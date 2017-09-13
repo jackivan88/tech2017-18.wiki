@@ -1,4 +1,4 @@
-Periods: 5
+Periods: 4 
 
 ## Before the Lesson
 
@@ -34,16 +34,16 @@ Periods: 5
 ### Period 3
 
 1. Write down tonight's homework in your planner and leave your planner on your desk for me to sign
+2. Check your email for the lesson objectives, opening instructions, and homework
 
 ### Period 4
 
 1. Write down tonight's homework in your planner and leave your planner on your desk for me to sign
-
-### Period 5
-
-1. Write down tonight's homework in your planner and leave your planner on your desk for me to sign
+2. Check your email for the lesson objectives, opening instructions, and homework
 
 ## Assessment
+
+### Period 1
 
 1. Class Procedures Quiz
 
@@ -78,26 +78,27 @@ Windows Login Tutorial (oo. 2,3): Complete this assignment silently so you don't
 1. Sign up for Quizlet or log in if you already have an account
 2. Join my Quizlet class
 3. Sign up for Typing.com
+4. Join my Typing.com class
 
 ## Guided Practice
 
-1. ​
+1. 
 
 ## Independent Practice
 
-1. ​
+1. 
 
 ## Guided Instruction
 
-1. ​
+1. 
 
 ## Guided Practice
 
-1. ​
+1. 
 
 ## Independent Practice
 
-1. ​
+1. 
 
 ## Assessment
 
@@ -121,10 +122,6 @@ Create and share a Word document, PowerPoint presentation, and Excel spreadsheet
 1. Email Mr. Olinda a screenshot (including the entire screen) of Office.com being accessed on your home computer (9/15)
 
 ### Period 4
-
-1. Email Mr. Olinda a screenshot (including the entire screen) of Office.com being accessed on your home computer (9/15)
-
-### Period 5
 
 1. Email Mr. Olinda a screenshot (including the entire screen) of Office.com being accessed on your home computer (9/15)
 
