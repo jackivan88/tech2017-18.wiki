@@ -49,7 +49,3 @@ Periods: 1
 
 1. Review SIS for each student
 2. Review Questions and Answers worksheets
-
----
-
-[Go Home](index.html)
