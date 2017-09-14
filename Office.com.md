@@ -101,6 +101,7 @@ Create and share a Word document, PowerPoint presentation, and Excel spreadsheet
 
 首先，在Office.com中创建一个Word文档。创建Word文档的名称共享一个Word文档，并写出一段内容告诉我你的一天到目前为止。然后与我共享文档，确保我只能查看它，而不是编辑它。其次，在Office.com中创建PowerPoint演示文稿。制作PowerPoint演示文稿的名称共享PowerPoint演示文稿，并制作第一张幻灯片“狗与猫”的标题。然后与我分享演示文稿，确保我只能查看，而不是编辑它。第三，在Office.com中创建Excel电子表格。使Excel电子表格的名称共享Excel电子表格，并在B1单元格的A1单元格和姓氏中键入名字。然后，在下面输入一个人的姓名，每行一个人。确保你包括所有的同伴。然后与我共享电子表格，确保我只能查看，而不是编辑它。文档，演示文稿和电子表格名称的拼写和大小写计数。[点击此处查看标记指南。](https://chapelfieldschools-my.sharepoint.com/personal/j_olinda_chapelfield_org/_layouts/15/guestaccess.aspx?guestaccesstoken=T7SFnvpPllRebjf7pW7AZel5RJPbk9Q7gDCqcJJLNhI%3d&docid=2_06eef6e3907f74d339fd018a27cb309db&rev=1)
 
+
 ## Homework
 
 ### Period 1
