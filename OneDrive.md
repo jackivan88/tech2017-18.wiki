@@ -17,7 +17,7 @@ Periods: 1
 
 1. YouTube: [What is cloud storage and OneDrive?](https://youtu.be/1kkAPJwwznM)
 2. YouTube: [Logging into OneDrive](https://youtu.be/Z-pER89Zfqk)
-3. YouTube: [Sharing a File]()
+3. YouTube: [Sharing a File](https://youtu.be/_ztTjvfy3ig)
 
 ## Guided Practice
 
