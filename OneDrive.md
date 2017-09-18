@@ -3,6 +3,8 @@ Periods: 1
 ## Before the Lesson
 
 1. Make sure OneDrive is installed on all student stations
+2. Record `Logging into OneDrive` tutorial video
+3. Record `Sharing a File` tutorial video
 
 ## Objectives
 
@@ -13,8 +15,9 @@ Periods: 1
 
 ## Guided Instruction
 
-1. YouTube: [Logging into OneDrive]()
-2. YouTube: [Sharing a File]()
+1. YouTube: [What is cloud storage and OneDrive?](https://youtu.be/1kkAPJwwznM)
+2. YouTube: [Logging into OneDrive]()
+3. YouTube: [Sharing a File]()
 
 ## Guided Practice
 
@@ -28,5 +31,7 @@ Periods: 1
 3. Upload one of the sample wallpapers from your computer and share it with me through OneDrive
 
 ## Assessment
+
+1. Teach Me: Send me an email explaining in as much detail as possible how to share a file through OneDrive. Your explanation should include a brief explanation of what OneDrive is along with a numbered list of steps I should take, starting with logging into OneDrive.
 
 ## After the Lesson
