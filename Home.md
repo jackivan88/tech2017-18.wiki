@@ -6,17 +6,17 @@
 
 [[Office.com]]
 
-OneDrive
+[[OneDrive]]
 
-Quizlet
+[[Quizlet]]
 
-Keyboarding
+[[Keyboarding]]
 
-Word
+[[Word]]
 
-Excel
+[[Excel]]
 
-PowerPoint
+[[PowerPoint]]
 
 ## Unit 2: The Nature of Technology
 
