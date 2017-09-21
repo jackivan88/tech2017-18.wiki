@@ -1,5 +1,7 @@
 ## Unit 1: Getting Started
 
+In Unit 1, students will learn how to log into Windows, log into their Office 365 accounts, use OneDrive, Word, Excel, and PowerPoint. They will also set up and use Quizlet, ReadTheory, and Typing.com accounts.
+
 [[Orientation]]
 
 [[Logging into Windows]]
