@@ -8,10 +8,6 @@
 
 [[OneDrive]]
 
-[[Quizlet]]
-
-[[Keyboarding]]
-
 [[Word]]
 
 [[Excel]]
