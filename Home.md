@@ -16,6 +16,10 @@ In Unit 1, students will learn how to log into Windows, log into their Office 36
 
 [[PowerPoint]]
 
+### Projects
+
+[[Current Events Project]]
+
 ## Unit 2: The Nature of Technology
 
 What Is the Difference Between Technology, Science, and Engineering?
