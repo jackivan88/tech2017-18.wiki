@@ -18,7 +18,7 @@ In Unit 1, students will learn how to log into Windows, log into their Office 36
 
 ### Projects
 
-[[Current Events Project]]
+[[Current Event Project]]
 
 ## Unit 2: The Nature of Technology
 
