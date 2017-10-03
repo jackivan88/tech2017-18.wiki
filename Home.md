@@ -12,9 +12,9 @@ In Unit 1, students will learn how to log into Windows, log into their Office 36
 
 [[Word]]
 
-[[Excel]]
-
 [[PowerPoint]]
+
+[[Excel]]
 
 ### Projects
 
