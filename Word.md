@@ -13,5 +13,7 @@
 
 ## Assessment
 
+1. [[Current Event Project]]
+
 ## Homework
 
