@@ -32,4 +32,4 @@ Periods: 3
 
 ## Quick Activity
 
-1. Collect and assemble the materials listed under Quick Activity on p. 10 to make a sundial. You must accurately mark the hours from 9:00am and 3:00pm on the sundial and bring the sundial (intact) to class on Monday, October 23 in order to receive credit. On a separate piece of paper, answer the two questions at the end of the activity in complete sentences and turn it in along with the project. If you complete it early, you may turn it in early.
+Collect and assemble the materials listed under Quick Activity on p. 10 to make a sundial. You must accurately mark the hours from 9:00am and 3:00pm on the sundial and bring the sundial (intact) to class on Monday, October 23 in order to receive credit. On a separate piece of paper, answer the two questions at the end of the activity in complete sentences and turn it in along with the project. If you complete it early, you may turn it in early.
