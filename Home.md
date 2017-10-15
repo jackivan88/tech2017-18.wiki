@@ -1,6 +1,6 @@
 ## Unit 1: Getting Started
 
-In Unit 1, students will learn how to log into Windows, log into their Office 365 accounts, use OneDrive, Word, Excel, and PowerPoint. They will also set up and use Quizlet, ReadTheory, and Typing.com accounts.
+In Unit 1, students will learn how to log into Windows, log into their Office 365 accounts, use OneDrive, use Word 2016, and do basic fact-checking. They will also set up and use Quizlet, ReadTheory, and Typing.com accounts.
 
 [[Orientation]]
 
@@ -12,9 +12,9 @@ In Unit 1, students will learn how to log into Windows, log into their Office 36
 
 [[Word]]
 
-[[PowerPoint]]
+PowerPoint
 
-[[Excel]]
+Excel
 
 ### Projects
 
@@ -22,11 +22,11 @@ In Unit 1, students will learn how to log into Windows, log into their Office 36
 
 ## Unit 2: The Nature of Technology
 
-What Is the Difference Between Technology, Science, and Engineering?
+[[What Is the Difference Between Technology, Science, and Engineering?]]
 
-Why Study Engineering and Technology?
+[[Why Study Engineering and Technology?]]
 
-Key Ideas in Engineering and Technology
+[[Key Ideas in Engineering and Technology]]
 
 Technology and Early History
 
