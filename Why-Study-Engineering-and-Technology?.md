@@ -4,6 +4,7 @@ Periods: 3
 ## Before the Lesson
 
 1. Prepare Rally Swap: Chapter 1.2 Assessment handout
+1. Prepare Rally Swap: People in Technology: Dean Kamen handout
 
 ## Objectives
 
@@ -14,7 +15,7 @@ Periods: 3
 
 ## Prior Knowledge
 
-
+1. Socrative: How do you think communication technology will change in the next ten years?
 
 ## Guided Instruction
 
@@ -27,7 +28,7 @@ Periods: 3
 
 ## Independent Practice
 
-
+1. Draw Something: Positive and Negative Consequences
 
 ## Assessment
 
@@ -36,15 +37,8 @@ Periods: 3
 
 ## Guided Instruction
 
-
+1. Rally Read: People in Technology: Dean Kamen (p. 15)
 
 ## Guided Practice
 
-
-
-## Independent Practice
-
-
-
-## Assessment
-
+1. Rally Swap: People in Technology: Dean Kamen (p. 15)
