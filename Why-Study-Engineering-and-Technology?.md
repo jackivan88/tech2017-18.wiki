@@ -15,11 +15,12 @@ Periods: 3
 
 ## Prior Knowledge
 
-1. Socrative: How do you think communication technology will change in the next ten years?
+1. Review: Chapter 1.1 Assessment
 
 ## Guided Instruction
 
 1. Rally Read: Why Study Engineering and Technology? (pp. 11-14)
+1. Discussion: Knowledge is Freedom
 
 ## Guided Practice
 
