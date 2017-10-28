@@ -3,8 +3,8 @@ Periods: 3
 
 ## Before the Lesson
 
-1. Prepare Rally Swap: Chapter 1.2 Assessment handout
-1. Prepare Rally Swap: People in Technology: Dean Kamen handout
+1. Prepare _Rally Swap: Chapter 1.2 Assessment_ handout and record review audio
+1. Prepare _Rally Swap: People in Technology: Dean Kamen_ handout
 
 ## Objectives
 
@@ -25,7 +25,7 @@ Periods: 3
 ## Guided Practice
 
 1. Concept Map: Why Study Engineering and Technology? (pp. 11-14)
-1. Rally Swap: Chapter 1.1 Assessment (p. 14)
+1. Rally Swap: Chapter 1.2 Assessment (p. 14)
 
 ## Independent Practice
 

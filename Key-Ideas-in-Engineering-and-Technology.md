@@ -4,7 +4,7 @@ Periods: 5
 ## Before the Lesson
 
 1. Purchase or requisition index cards for the Flash Cards activity
-1. Create _Rally Swap: Chapter 1.3 Assessment_ handout
+1. Create _Rally Swap: Chapter 1.3 Assessment_ handout and record review audio
 1. Create _Rally Swap: Connecting to STEM_ handout
 1. Create _Rally Swap: Product Comparison Table_ handout
 
