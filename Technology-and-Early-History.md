@@ -3,12 +3,12 @@ Periods: 3
 
 ## Before the Lesson
 
-1. Prepare the _Rally Swap: Discovery vs. Invention_ handout
+1. Prepare the _Rally Swap: Discovery or Invention?_ handout
 1. Prepare the _Rally Swap: Technology and Early History_ handout
 
 ## Prior Knowledge
 
-1. Rally Swap: Discovery vs. Invention
+1. Rally Swap: Discovery or Invention?
 
 ## Guided Instruction
 
