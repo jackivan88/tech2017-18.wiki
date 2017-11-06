@@ -4,6 +4,7 @@ Periods: 3
 ## Before the Lesson
 
 1. Prepare the _Rally Swap: Discovery or Invention?_ handout
+1. Prepare the _T-List: Discovery or Invention?_ handout
 1. Prepare the _Rally Swap: Technology and Early History_ handout
 
 ## Objectives
