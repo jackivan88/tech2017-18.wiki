@@ -12,11 +12,11 @@ Periods: 3
 
 ## Guided Instruction
 
-1. Rally Read: Technology and Early History
+1. Rally Read: Technology and Early History (pp. 30-35)
 
 ## Guided Practice
 
-1. Rally Swap: Technology and Early History
+1. Rally Swap: Technology and Early History (p. 35)
 
 ## Independent Practice
 
