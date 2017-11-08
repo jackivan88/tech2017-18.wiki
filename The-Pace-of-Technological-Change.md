@@ -23,14 +23,14 @@ Periods: 2
 
 ## Independent Practice
 
-Processes: Research one of the following processes and create a slide presentation that illustrates the steps of the process:
+Processes: Research one of the following processes and create a slide presentation named "Processes In-Class Project" that illustrates the steps of the process:
 
 * How wheat in the field is processed into a loaf of bread;
 * How a cotton plant is processed into a shirt;
 * How waste water from our homes is processed back into drinking water; or
 * How a cocoa plant is processed into chocolate.
 
-Each step must be on its own slide and must include a picture of the step along with the text explaining the step in the process as well as the technology involved in that step.
+Each step must be on its own slide and must include a picture of the step along with the text explaining the step in the process as well as the technology involved in that step. Share the presentation with me as **view-only**.
 
 ## Assessment
 
