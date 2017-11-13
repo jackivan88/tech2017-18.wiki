@@ -30,8 +30,7 @@ Processes: Research one of the following processes and create a slide presentati
 * How waste water from our homes is processed back into drinking water; or
 * How a cocoa plant is processed into chocolate.
 
-Each step must be on its own slide and must include a picture of the step along with the text explaining the step in the process as well as the technology involved in that step. The explanation must be written using complete sentences with appropriate capitalization and punctuation. Share the presentation with me as **view-only**.
-
+Each step must be on its own slide. Each slide must include a picture of the step, text explaining the step in the process, and the technology involved in that step. **The explanation must be written using complete sentences with appropriate capitalization and punctuation.** Share the presentation with me as **view-only**.
 ## Assessment
 
 1. Chapter 2 Matching Terms Quiz
