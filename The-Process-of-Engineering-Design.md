@@ -11,7 +11,7 @@
 
 ## Guided Instruction
 
-1. Rally Read: _The Process of Engineering Design_ and _Connecting to STEM_ (pp. 60-69)
+1. Rally Read: _Setting the Scene_, _The Process of Engineering Design_, and _Connecting to STEM_ (pp. 59-69)
 
 ## Guided Practice
 
