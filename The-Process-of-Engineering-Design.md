@@ -2,6 +2,13 @@
 
 1. Prepare _Rally Swap: The Process of Engineering Design_ handout
 
+## Objectives
+
+1. Show that people have always been problem-solvers and that we use technology to make life easier.
+1. Clarify this concept: Designing is a process; during this process, solutions are carefully thought out and refined.
+1. Explain that during the "informed design process," technologists must consider the principles of quality, ergonomics, safety, aesthetics, and functionality.
+1. Explain that school-based technical problems will be less complex than real-world problems.
+
 ## Guided Instruction
 
 1. Rally Read: _The Process of Engineering Design_ and _Connecting to STEM_ (pp. 60-69)
