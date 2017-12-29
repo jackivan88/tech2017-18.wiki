@@ -28,4 +28,4 @@ Plagiarism will result in a zero on the assignment, without the opportunity to c
 
 **Source:** Council of Writing Program Administrators. “Defining and Avoiding Plagiarism: The WPA Statement on Best Practices.” _Council of Writing Program Administrators_, Jan. 2003, http://wpacouncil.org/positions/WPAplagiarism.pdf.
 
-For more information on what plagiarism is, [consult the Purdue OWL: Avoiding Plagiarism resource](https://owl.english.purdue.edu/owl/resource/589/1/). When in doubt, ask.
+For more information on what plagiarism is, [consult the Purdue OWL: Avoiding Plagiarism resource](https://owl.english.purdue.edu/owl/resource/589/1/). When in doubt, ask. Please [use the NCSU Citation Builder](http://www.lib.ncsu.edu/citationbuilder/) when creating citations.
