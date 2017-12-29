@@ -22,3 +22,5 @@
 1. 
 
 ## Assessment
+
+1. Chapter 5.1 Terms Quiz
