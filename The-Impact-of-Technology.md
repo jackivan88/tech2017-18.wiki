@@ -20,4 +20,4 @@
 
 ## Independent Practice
 
-1. [Portfolio: The Impact of Technology](https://chapelfieldschools-my.sharepoint.com/personal/j_olinda_chapelfield_org/Documents/TECH%20Portfolio%20-%20The%20Impact%20of%20Technology.docx?web=1)
+1. [Portfolio: The Impact of Technology](https://chapelfieldschools-my.sharepoint.com/personal/j_olinda_chapelfield_org/Documents/TECH%20Portfolio%20-%20The%20Impact%20of%20Technology.docx?web=1) and the [PowerPoint template](https://chapelfieldschools-my.sharepoint.com/personal/j_olinda_chapelfield_org/Documents/TECH%20The%20Impact%20of%20Technology%20-%20Student%20Name.pptx?web=1)
