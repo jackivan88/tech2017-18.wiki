@@ -20,7 +20,9 @@
 
 ## Independent Practice
 
-Assemble a portfolio piece about technology using the template I've provided. Select an invention you feel has had the greatest impact on humanity. The first slide must include a photo of the invention, along with a citation indicating its source. The first slide must also include a one paragraph description of the invention, written in your own words. The second slide must include a timeline of the development of the invention with the five most important milestones. The third slide must include a picture of the inventor along with a citation indicating its source. The third slide must also include a one paragraph biography of the inventor, written in your own words. The fourth slide must include a one paragraph explanation of the reasons you think the invention was significant to humanity, written in your own words.
+Assemble a portfolio piece about technology using the template I've provided. Save a copy of the template to your OneDrive and change "Student Name" in the title to your name. Share it with me as "view only".
+
+Select an invention you feel has had the greatest impact on humanity. The first slide must have the name of the invention as the title and the name of the inventor as the subtitle. The second slide must include a photo of the invention, along with a citation indicating its source. The second slide must also include a one paragraph description of the invention, written in your own words. The third slide must include a timeline of the development of the invention with the five most important milestones. The fourth slide must include a picture of the inventor along with a citation indicating its source. The fourth slide must also include a one paragraph biography of the inventor, written in your own words. The fifth slide must include a one paragraph explanation of the reasons you think the invention was significant to humanity, written in your own words.
 
 Plagiarism will result in a zero on the assignment, without the opportunity to correct the assignment. The Council of Writing Program Administrators gives this definition for plagiarism:
 
