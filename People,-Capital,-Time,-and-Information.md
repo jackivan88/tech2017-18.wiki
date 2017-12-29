@@ -19,7 +19,7 @@
 
 ## Independent Practice
 
-1. 
+1. Concept Map: Resources for Technology
 
 ## Assessment
 
