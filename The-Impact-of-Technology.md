@@ -20,3 +20,11 @@
 
 ## Independent Practice
 
+Assemble a portfolio piece about technology using the template I've provided. Select an invention you feel has had the greatest impact on humanity. The first slide must include a photo of the invention, along with a citation indicating its source. The first slide must also include a one paragraph description of the invention, written in your own words. The second slide must include a timeline of the development of the invention with the five most important milestones. The third slide must include a picture of the inventor along with a citation indicating its source. The third slide must also include a one paragraph biography of the inventor, written in your own words. The fourth slide must include a one paragraph explanation of the reasons you think the invention was significant to humanity, written in your own words.
+
+Plagiarism will result in a zero, without the opportunity to correct the assignment. The Council of Writing Program Administrators gives this definition for plagiarism:
+
+> In an instructional setting, plagiarism occurs when a writer deliberately uses someone else’s language, ideas, or other original (not common-knowledge) material without acknowledg­ing its source.
+
+```Council of Writing Program Administrators. “Defining and Avoiding Plagiarism: The WPA Statement on Best Practices.” _Council of Writing Program Administrators_, Jan. 2003, http://wpacouncil.org/positions/WPAplagiarism.pdf.```
+
